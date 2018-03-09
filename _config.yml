@@ -62,8 +62,8 @@ kramdown:
 # Gitalk
 gitalk:
   enable: true    #是否开启Gitalk评论
-  clientID: f2c84e7629bb1446c1a4   #生成的clientID
-  clientSecret: REDACTED_GITALK_CLIENT_SECRET  #同上
+  clientID: f2c84e7629bb1446c1a4                            #生成的clientID
+  clientSecret: REDACTED_GITALK_CLIENT_SECRET    #生成的clientSecret
   repo: qiubaiying.github.io    #仓库名称
   owner: qiubaiying    #github用户名
   admin: qiubaiying
